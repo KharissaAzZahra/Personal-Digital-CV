@@ -1,0 +1,755 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Kharissa Az-Zahra | Telecommunication Engineering Digital CV</title>
+    <meta
+      name="description"
+      content="Digital CV of Kharissa Az-Zahra, Telecommunication Engineering student at Politeknik Negeri Semarang, focusing on RF, calibration, and networking."
+    />
+    <meta property="og:title" content="Kharissa Az-Zahra | Digital CV" />
+    <meta
+      property="og:description"
+      content="Telecommunication Engineering portfolio: RF, calibration, fiber optics, and certifications."
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📡</text></svg>"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+    <header class="nav">
+      <a class="brand" href="#profile"><span class="brand-pulse" aria-hidden="true"></span>KA<span class="brand-sub">.RF</span></a>
+      <div class="nav-actions">
+        <button class="theme-btn" id="themeToggle" type="button" aria-label="Switch color theme" title="Switch Light / Dark theme">
+          <span class="theme-icon" aria-hidden="true">◐</span>
+          <span class="theme-label">Theme</span>
+        </button>
+        <button class="burger" aria-label="Open menu" aria-expanded="false">
+          Menu
+        </button>
+      </div>
+      <nav id="menu">
+        <a href="#about">About</a><a href="#education">Education</a
+        ><a href="#skills">Skills</a> <a href="#experience">Experience</a
+        ><a href="#organization">Organization</a><a href="#gallery">Gallery</a
+        ><a href="#projects">Projects</a><a href="#certificates">Certificates</a
+        ><a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section id="profile" class="hero">
+        <div class="hero-text">
+          <p class="status">
+            <span class="dot"></span> Open to career opportunities
+          </p>
+          <h1>Kharissa Az-Zahra</h1>
+          <p class="lead">
+            Telecommunication Engineering student focusing on RF, instrument
+            calibration, and networking.
+          </p>
+          <div class="rf-wave" aria-hidden="true">
+            <svg viewBox="0 0 280 28" preserveAspectRatio="none">
+              <path class="wave-bg" d="M0 14 Q 17.5 2, 35 14 T 70 14 T 105 14 T 140 14 T 175 14 T 210 14 T 245 14 T 280 14" />
+              <path class="wave-fg" d="M0 14 Q 17.5 2, 35 14 T 70 14 T 105 14 T 140 14 T 175 14 T 210 14 T 245 14 T 280 14" />
+            </svg>
+            <span class="rf-tag">RF • CALIBRATION • NETWORKING</span>
+          </div>
+          <div class="cta">
+            <a class="btn" href="#projects">View projects</a
+            ><a class="btn ghost" href="#contact">Contact me</a>
+          </div>
+          <div class="telemetry-strip" aria-label="Key highlights">
+            <div class="t-item">
+              <span class="t-val">3.62</span>
+              <span class="t-lbl">GPA / 4.00</span>
+            </div>
+            <div class="t-item">
+              <span class="t-val">BNSP</span>
+              <span class="t-lbl">RF Engineer</span>
+            </div>
+            <div class="t-item">
+              <span class="t-val">CCNA</span>
+              <span class="t-lbl">Cisco Certified</span>
+            </div>
+            <div class="t-item">
+              <span class="t-val">IDTH</span>
+              <span class="t-lbl">Calibration Intern</span>
+            </div>
+          </div>
+          <p class="hint">
+            Hover or click any node on the topology map to preview &amp; jump.
+          </p>
+        </div>
+        <div class="hero-viz">
+          <div class="radar-ring r1" aria-hidden="true"></div>
+          <div class="radar-ring r2" aria-hidden="true"></div>
+          <div class="photo-wrap">
+            <img
+              class="photo"
+              src="assets/foto.jpg"
+              alt="Portrait of Kharissa Az-Zahra"
+            />
+          </div>
+          <svg
+            id="topo"
+            viewBox="0 0 420 420"
+            role="group"
+            aria-label="Network topology navigation map"
+          ></svg>
+          <div class="topo-readout" id="topoReadout" aria-live="polite">
+            <span class="tr-dot"></span>
+            <span class="tr-text">NODE READY // SELECT DESTINATION</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="about">
+        <span class="sec-kicker">01 // PROFILE &amp; FOCUS</span><h2>About Me</h2>
+        <div class="cols">
+          <p>
+            A D4 Telecommunication Engineering student at Politeknik Negeri
+            Semarang (GPA: 3.62/4.00) with a strong interest in Radio Frequency
+            (RF), networking, and IoT systems. Certified in BNSP RF Engineer
+            and CCNA, with experience ranging from RF instrument calibration to
+            organizational leadership.
+          </p>
+          <dl class="facts">
+            <dt>Areas of Interest</dt>
+            <dd>
+              Radio Frequency (RF), cellular communication systems, test and
+              calibration, fiber optic networks
+            </dd>
+            <dt>Core Strengths</dt>
+            <dd>
+              Detail-oriented, procedural compliance, continuous learner,
+              collaborative team player
+            </dd>
+            <dt>Career Objective</dt>
+            <dd>
+              RF Engineer / Test and Calibration Engineer in the
+              telecommunications industry
+            </dd>
+          </dl>
+        </div>
+      </section>
+
+      <section id="education">
+        <span class="sec-kicker">02 // ACADEMIC RECORD</span><h2>Education</h2>
+        <ol class="timeline">
+          <li>
+            <time>2023 - Present</time>
+            <h3>Applied Bachelor (D4) in Telecommunication Engineering</h3>
+            <p>Politeknik Negeri Semarang. GPA 3.62 / 4.00.</p>
+          </li>
+          <li>
+            <time>2020 - 2023</time>
+            <h3>SMA Muhammadiyah 01 Pekajangan</h3>
+            <p>Mathematics and Natural Sciences (MIPA) Major.</p>
+          </li>
+        </ol>
+      </section>
+
+      <section id="skills">
+        <span class="sec-kicker">03 // CORE COMPETENCIES</span><h2>Skills</h2>
+        <div class="tabs" role="tablist">
+          <button role="tab" aria-selected="true" data-tab="tech">
+            Technical
+          </button>
+          <button role="tab" aria-selected="false" data-tab="soft">
+            Soft Skills
+          </button>
+        </div>
+        <ul class="skills" id="tech">
+          <li><span class="sk-code">01</span>Basic Python for networking</li>
+          <li><span class="sk-code">02</span>ISO/IEC 17025:2017 and measurement uncertainty</li>
+          <li><span class="sk-code">03</span>RF measurement instrument calibration and operation</li>
+          <li><span class="sk-code">04</span>Radio Frequency (RF) and cellular communication systems</li>
+        </ul>
+        <ul class="skills" id="soft" hidden>
+          <li>Time management</li>
+          <li>Teamwork</li>
+          <li>Communication</li>
+          <li>Problem solving</li>
+        </ul>
+      </section>
+
+      <section id="experience">
+        <span class="sec-kicker">04 // FIELD &amp; LAB WORK</span><h2>Experience</h2>
+        <ol class="timeline">
+          <li>
+            <time>February - July 2026</time>
+            <h3>Calibration Technician (Intern)</h3>
+            <p class="org">Indonesia Digital Test House (IDTH) Komdigi</p>
+            <ul>
+              <li>
+                Operated and calibrated spectrum analyzers, signal generators,
+                frequency counters, as well as RF power meters and power
+                sensors.
+              </li>
+              <li>
+                Studied fundamentals of time and frequency calibration along
+                with measurement uncertainty evaluation.
+              </li>
+              <li>
+                Learned laboratory governance and the ISO/IEC 17025:2017 quality
+                management system.
+              </li>
+              <li>
+                Operated EMC testing and electrical safety testing instruments.
+              </li>
+            </ul>
+          </li>
+        </ol>
+      </section>
+
+      <section id="organization">
+        <span class="sec-kicker">05 // LEADERSHIP &amp; CAMPUS</span><h2>Organization</h2>
+        <p class="sub">
+          Extracurricular organizational experience. Swipe or click a photo to
+          enlarge.
+        </p>
+        <article class="org-card">
+          <div class="org-text">
+            <time>2025 - Present</time>
+            <h3>Human Resource Development (PSDM) Staff</h3>
+            <p class="org">PDC Central Java</p>
+            <ul>
+              <li>
+                Involved in planning, selection, and recruitment of new members.
+              </li>
+              <li>
+                Represented PDC as a delegate at the SAMBA KIP-K 2025
+                Motivational Seminar at Politeknik Negeri Semarang.
+              </li>
+            </ul>
+          </div>
+          <div class="slider" data-slider>
+            <div class="slides" data-group="org-pdc" data-shape="wide">
+              <figure class="slide">
+                <button type="button">
+                  <img
+                    src="assets/organisasi/pdc-1.jpg"
+                    alt="PDC Central Java delegates posing in front of the SAMBA KIP-K 2025 Motivational Seminar screen"
+                    loading="lazy"
+                  />
+                </button>
+                <figcaption>
+                  PDC Central Java delegates at the SAMBA KIP-K 2025
+                  Motivational Seminar, December 20, 2025, Politeknik Negeri
+                  Semarang.
+                </figcaption>
+              </figure>
+            </div>
+            <div class="sl-nav">
+              <button
+                type="button"
+                class="sl-btn prev"
+                aria-label="Previous photo"
+              >
+                &#8249;
+              </button>
+              <div class="dots"></div>
+              <button
+                type="button"
+                class="sl-btn next"
+                aria-label="Next photo"
+              >
+                &#8250;
+              </button>
+            </div>
+          </div>
+        </article>
+        <article class="org-card">
+          <div class="org-text">
+            <time>2024 - 2025</time>
+            <h3>Logistics &amp; Household Affairs Staff</h3>
+            <p class="org">Kamadiksi Polines</p>
+            <ul>
+              <li>
+                Managed and supplied logistical needs to ensure smooth execution
+                of organizational events.
+              </li>
+              <li>
+                Served as Chief Organizer for the Kamadiksi Polines Islamic
+                Study &amp; Iftar Gathering.
+              </li>
+              <li>
+                Participated in Gelora Mahasiswa Bidikmisi and a comparative
+                study visit to Universitas Islam Sultan Agung.
+              </li>
+            </ul>
+          </div>
+          <div class="slider" data-slider>
+            <div class="slides" data-group="org-kamadiksi" data-shape="wide">
+              <figure class="slide">
+                <button type="button">
+                  <img
+                    src="assets/organisasi/kamadiksi-1.jpg"
+                    alt="Group photo of participants and committee members at Gelora Mahasiswa Bidikmisi"
+                    loading="lazy"
+                  />
+                </button>
+                <figcaption>
+                  Gelora Mahasiswa Bidikmisi KAMADIKSI, May 31, 2025, Integrated
+                  Lecture Building, Politeknik Negeri Semarang.
+                </figcaption>
+              </figure>
+              <figure class="slide">
+                <button type="button">
+                  <img
+                    src="assets/organisasi/kamadiksi-2.jpg"
+                    alt="Committee members of Kamadiksi Polines Islamic Study and Iftar Gathering posing in front of the event banner"
+                    loading="lazy"
+                  />
+                </button>
+                <figcaption>
+                  Served as Chief Organizer for the KAMADIKSI Polines Islamic
+                  Study &amp; Iftar Gathering.
+                </figcaption>
+              </figure>
+              <figure class="slide">
+                <button type="button">
+                  <img
+                    src="assets/organisasi/kamadiksi-3.jpg"
+                    alt="KAMADIKSI and FORBISA committee members posing in front of the comparative study screen"
+                    loading="lazy"
+                  />
+                </button>
+                <figcaption>
+                  Comparative study visit to Universitas Islam Sultan Agung
+                  (FORBISA x KAMADIKSI) to exchange organizational development
+                  insights.
+                </figcaption>
+              </figure>
+            </div>
+            <div class="sl-nav">
+              <button
+                type="button"
+                class="sl-btn prev"
+                aria-label="Previous photo"
+              >
+                &#8249;
+              </button>
+              <div class="dots"></div>
+              <button
+                type="button"
+                class="sl-btn next"
+                aria-label="Next photo"
+              >
+                &#8250;
+              </button>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <section id="gallery">
+        <span class="sec-kicker">06 // IDTH DOCUMENTATION</span><h2>Internship Gallery</h2>
+        <p class="sub">
+          Highlights from six months at IDTH Komdigi. Swipe or click a photo to
+          enlarge.
+        </p>
+        <div class="slider magang-slider" data-slider>
+          <div class="slides" data-group="magang" data-shape="wide">
+            <figure class="slide">
+              <button
+                type="button"
+                data-cap="Internship Certificate: LISN Rohde &amp; Schwarz ENV432 Calibration (Feb 9 - Jul 31, 2026)"
+              >
+                <img
+                  src="assets/magang-cert-1.jpg"
+                  alt="Internship Certificate for Calibration of Line Impedance Stabilization Network (LISN) Rohde & Schwarz ENV432"
+                  loading="lazy"
+                />
+              </button>
+              <figcaption>
+                Internship Certificate: LISN Rohde &amp; Schwarz ENV432
+                Calibration (Feb 9 – Jul 31, 2026)
+              </figcaption>
+            </figure>
+            <figure class="slide">
+              <button
+                type="button"
+                data-cap="Internship Certificate: Laboratory Management, QMS, and EMC &amp; Electrical Testing (Feb 2 - Apr 20, 2026)"
+              >
+                <img
+                  src="assets/magang-cert-2.jpg"
+                  alt="Internship Certificate for Laboratory Management, Quality Management System, and EMC & Electrical Testing"
+                  loading="lazy"
+                />
+              </button>
+              <figcaption>
+                Internship Certificate: Laboratory Management, QMS, and EMC
+                &amp; Electrical Testing (Feb 2 – Apr 20, 2026)
+              </figcaption>
+            </figure>
+            <figure class="slide">
+              <button
+                type="button"
+                data-cap="Internship Certificate: Radio Frequency (RF) Measurement Instrument Operation &amp; Calibration (May 4 - Jul 31, 2026)"
+              >
+                <img
+                  src="assets/magang-cert-3.jpg"
+                  alt="Internship Certificate for Operation and Calibration of Radio Frequency (RF) Measurement Instruments"
+                  loading="lazy"
+                />
+              </button>
+              <figcaption>
+                Internship Certificate: RF Measurement Instrument Operation
+                &amp; Calibration (May 4 – Jul 31, 2026)
+              </figcaption>
+            </figure>
+            <figure class="slide">
+              <button
+                type="button"
+                data-cap="Calibrating a Spectrum Analyzer at the IDTH Calibration Laboratory"
+              >
+                <img
+                  src="assets/magang-1.jpg"
+                  alt="Kharissa operating a handheld RF measurement instrument"
+                  loading="lazy"
+                />
+              </button>
+              <figcaption>
+                Calibrating a Spectrum Analyzer at the IDTH Calibration
+                Laboratory
+              </figcaption>
+            </figure>
+            <figure class="slide">
+              <button
+                type="button"
+                data-cap="Master of Ceremonies at IDTH Connect Class"
+              >
+                <img
+                  src="assets/magang-2.jpg"
+                  alt="Kharissa speaking with a microphone at the IDTH Connect Class event"
+                  loading="lazy"
+                />
+              </button>
+              <figcaption>Master of Ceremonies at IDTH Connect Class</figcaption>
+            </figure>
+            <figure class="slide">
+              <button
+                type="button"
+                data-cap="Group documentation with fellow interns and mentor at IDTH Komdigi"
+              >
+                <img
+                  src="assets/magang-3.jpg"
+                  alt="Group photo with fellow interns and mentor in the IDTH Komdigi workspace"
+                  loading="lazy"
+                />
+              </button>
+              <figcaption>
+                Group documentation with fellow interns and mentor at IDTH
+                Komdigi
+              </figcaption>
+            </figure>
+            <figure class="slide">
+              <button
+                type="button"
+                data-cap="Documentation after testing inside the Antenna Calibration Chamber"
+              >
+                <img
+                  src="assets/magang-4.jpg"
+                  alt="Kharissa posing in front of the anechoic chamber absorber wall"
+                  loading="lazy"
+                />
+              </button>
+              <figcaption>
+                Documentation after testing inside the Antenna Calibration
+                Chamber
+              </figcaption>
+            </figure>
+            <figure class="slide">
+              <button
+                type="button"
+                data-cap="Documentation inside the EMC Chamber"
+              >
+                <img
+                  src="assets/magang-5.jpg"
+                  alt="Kharissa inside the EMC anechoic test chamber"
+                  loading="lazy"
+                />
+              </button>
+              <figcaption>Documentation inside the EMC Chamber</figcaption>
+            </figure>
+          </div>
+          <div class="sl-nav">
+            <button
+              type="button"
+              class="sl-btn prev"
+              aria-label="Previous photo"
+            >
+              &#8249;
+            </button>
+            <div class="dots"></div>
+            <button
+              type="button"
+              class="sl-btn next"
+              aria-label="Next photo"
+            >
+              &#8250;
+            </button>
+          </div>
+        </div>
+        <dialog id="lb" aria-label="Photo viewer">
+          <button class="lb-x" aria-label="Close">&times;</button>
+          <button class="lb-n prev" aria-label="Previous photo">
+            &#8249;
+          </button>
+          <figure>
+            <img alt="" />
+            <figcaption></figcaption>
+          </figure>
+          <button class="lb-n next" aria-label="Next photo">
+            &#8250;
+          </button>
+        </dialog>
+      </section>
+
+      <section id="projects">
+        <span class="sec-kicker">07 // ENGINEERING BUILDS</span><h2>Projects</h2>
+        <p class="sub">
+          Engineering prototypes and research projects I have built. Click a
+          photo to enlarge.
+        </p>
+        <div class="grid" data-group="proyek" data-shape="wide">
+          <article>
+            <figure class="pfig">
+              <button
+                type="button"
+                data-cap="Sensor and control modules (Thermavisiona Sensor, Socket, Sense, Supervise) used in the research."
+              >
+                <img
+                  class="thumb"
+                  src="assets/proyek/proyek-1.jpg"
+                  alt="Thermavisiona Sensor, Socket, Sense, and Supervise hardware modules on a desk"
+                  loading="lazy"
+                />
+              </button>
+              <figcaption>
+                Sensor and control modules (Thermavisiona Sensor, Socket, Sense,
+                Supervise) used in the research.
+              </figcaption>
+            </figure>
+            <div class="pbody">
+              <h3>Occupancy Detection-Based AC Control System</h3>
+              <p>
+                An automated air conditioner control system that detects human
+                occupancy inside a room so the AC operates only when needed to
+                optimize energy efficiency.
+              </p>
+              <p class="tags">
+                IoT, Occupancy detection, Energy efficiency, Sensors
+              </p>
+            </div>
+          </article>
+          <article>
+            <figure class="pfig">
+              <button
+                type="button"
+                data-cap="Presenting the smart donation box prototype and live dashboard with the team."
+              >
+                <img
+                  class="thumb"
+                  src="assets/proyek/proyek-2.jpg"
+                  alt="Three team members presenting the dashboard laptop, mobile app, and smart donation box prototype"
+                  loading="lazy"
+                />
+              </button>
+              <figcaption>
+                Presenting the smart donation box prototype and live dashboard
+                with the team.
+              </figcaption>
+            </figure>
+            <div class="pbody">
+              <h3>IoT-Based Smart Donation Box</h3>
+              <p>
+                A smart donation box prototype that digitally records incoming
+                contributions. Data is transmitted to a realtime database and
+                displayed on a web dashboard and mobile app for live fund
+                monitoring.
+              </p>
+              <p class="tags">
+                IoT, Realtime database, Web dashboard, Mobile application
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="certificates">
+        <span class="sec-kicker">08 // VERIFIED CREDENTIALS</span><h2>Certificates</h2>
+        <p class="sub">
+          Swipe or click a certificate to enlarge.
+        </p>
+        <div class="slider cert-slider" data-slider>
+          <div class="slides" data-group="sertifikat" data-shape="land">
+            <figure class="slide">
+              <button
+                type="button"
+                data-shape="portrait"
+                data-cap="RF Engineer, Certificate of Competence - BNSP, valid 2025 - 2028"
+              >
+                <img
+                  src="assets/sertifikat/sertifikat-1.jpg"
+                  alt="RF Engineer Certificate of Competence"
+                  loading="lazy"
+                />
+              </button>
+              <figcaption>
+                <b>RF Engineer, Certificate of Competence</b>
+                <span>BNSP, valid 2025 - 2028</span>
+              </figcaption>
+            </figure>
+            <figure class="slide">
+              <button
+                type="button"
+                data-cap="Enterprise Networking, Security, and Automation - Cisco Networking Academy, 2026"
+              >
+                <img
+                  src="assets/sertifikat/sertifikat-2.jpg"
+                  alt="Enterprise Networking, Security, and Automation Certificate"
+                  loading="lazy"
+                />
+              </button>
+              <figcaption>
+                <b>Enterprise Networking, Security, and Automation</b>
+                <span>Cisco Networking Academy, 2026</span>
+              </figcaption>
+            </figure>
+            <figure class="slide">
+              <button
+                type="button"
+                data-cap="Radio Frequency Engineer (VSGA) - Digital Talent Scholarship Komdigi, BPSDMP Yogyakarta, 2025"
+              >
+                <img
+                  src="assets/sertifikat/sertifikat-3.jpg"
+                  alt="Radio Frequency Engineer (VSGA) Certificate"
+                  loading="lazy"
+                />
+              </button>
+              <figcaption>
+                <b>Radio Frequency Engineer (VSGA)</b>
+                <span
+                  >Digital Talent Scholarship Komdigi, BPSDMP Yogyakarta,
+                  2025</span
+                >
+              </figcaption>
+            </figure>
+            <figure class="slide">
+              <button
+                type="button"
+                data-cap="Switching, Routing, and Wireless Essentials - Cisco Networking Academy, 2025"
+              >
+                <img
+                  src="assets/sertifikat/sertifikat-4.jpg"
+                  alt="Switching, Routing, and Wireless Essentials Certificate"
+                  loading="lazy"
+                />
+              </button>
+              <figcaption>
+                <b>Switching, Routing, and Wireless Essentials</b>
+                <span>Cisco Networking Academy, 2025</span>
+              </figcaption>
+            </figure>
+            <figure class="slide">
+              <button
+                type="button"
+                data-cap="Introduction to Networks - Cisco Networking Academy, 2024"
+              >
+                <img
+                  src="assets/sertifikat/sertifikat-5.jpg"
+                  alt="Introduction to Networks Certificate"
+                  loading="lazy"
+                />
+              </button>
+              <figcaption>
+                <b>Introduction to Networks</b>
+                <span>Cisco Networking Academy, 2024</span>
+              </figcaption>
+            </figure>
+          </div>
+          <div class="sl-nav">
+            <button
+              type="button"
+              class="sl-btn prev"
+              aria-label="Previous certificate"
+            >
+              &#8249;
+            </button>
+            <div class="dots"></div>
+            <button
+              type="button"
+              class="sl-btn next"
+              aria-label="Next certificate"
+            >
+              &#8250;
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact">
+        <span class="sec-kicker">09 // ESTABLISH LINK</span><h2>Contact</h2>
+        <p>
+          Feel free to reach out via email for internship, full-time job, or
+          collaboration opportunities.
+        </p>
+        <div class="rf-wave" aria-hidden="true">
+          <svg viewBox="0 0 280 28" preserveAspectRatio="none">
+            <path class="wave-bg" d="M0 14 Q 17.5 2, 35 14 T 70 14 T 105 14 T 140 14 T 175 14 T 210 14 T 245 14 T 280 14" />
+            <path class="wave-fg" d="M0 14 Q 17.5 2, 35 14 T 70 14 T 105 14 T 140 14 T 175 14 T 210 14 T 245 14 T 280 14" />
+          </svg>
+          <span class="rf-tag">RF • CALIBRATION • NETWORKING</span>
+        </div>
+        <div class="cta">
+          <button class="btn" id="copy" data-email="kharissazahraaa@gmail.com">
+            Copy email
+          </button>
+          <a class="btn ghost" href="mailto:kharissazahraaa@gmail.com"
+            >Send email</a
+          >
+          <a
+            class="btn ghost"
+            href="https://www.linkedin.com/in/kharissa-az-zahra-4666bb395?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_android"
+            target="_blank"
+            rel="noopener noreferrer"
+            >LinkedIn</a
+          >
+          <a
+            class="btn ghost"
+            href="https://github.com/KharissaAzZahra"
+            target="_blank"
+            rel="noopener noreferrer"
+            >GitHub</a
+          >
+          <a
+            class="btn ghost"
+            href="https://www.instagram.com/kharissaaz"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Instagram</a
+          >
+        </div>
+        <p id="toast" role="status" aria-live="polite"></p>
+      </section>
+    </main>
+    <footer>
+      <p>Kharissa Az-Zahra</p>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
