@@ -26,25 +26,30 @@
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <a class="skip" href="#main">Skip to content</a>
+    <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
     <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
     <header class="nav">
       <a class="brand" href="#profile"><span class="brand-pulse" aria-hidden="true"></span>KA<span class="brand-sub">.RF</span></a>
       <div class="nav-actions">
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn on" data-lang="en" aria-pressed="true">EN</button>
+          <span class="lang-sep" aria-hidden="true">|</span>
+          <button type="button" class="lang-btn" data-lang="id" aria-pressed="false">ID</button>
+        </div>
         <button class="theme-btn" id="themeToggle" type="button" aria-label="Switch color theme" title="Switch Light / Dark theme">
           <span class="theme-icon" aria-hidden="true">◐</span>
           <span class="theme-label">Theme</span>
         </button>
-        <button class="burger" aria-label="Open menu" aria-expanded="false">
+        <button class="burger" aria-label="Open menu" aria-expanded="false" data-i18n="menu">
           Menu
         </button>
       </div>
       <nav id="menu">
-        <a href="#about">About</a><a href="#education">Education</a
-        ><a href="#skills">Skills</a> <a href="#experience">Experience</a
-        ><a href="#organization">Organization</a><a href="#gallery">Gallery</a
-        ><a href="#projects">Projects</a><a href="#certificates">Certificates</a
-        ><a href="#contact">Contact</a>
+        <a href="#about" data-i18n="nav_about">About</a><a href="#education" data-i18n="nav_edu">Education</a
+        ><a href="#skills" data-i18n="nav_skills">Skills</a> <a href="#experience" data-i18n="nav_exp">Experience</a
+        ><a href="#organization" data-i18n="nav_org">Organization</a><a href="#gallery" data-i18n="nav_gal">Gallery</a
+        ><a href="#projects" data-i18n="nav_proj">Projects</a><a href="#certificates" data-i18n="nav_cert">Certificates</a
+        ><a href="#contact" data-i18n="nav_contact">Contact</a>
       </nav>
     </header>
 
@@ -52,10 +57,10 @@
       <section id="profile" class="hero">
         <div class="hero-text">
           <p class="status">
-            <span class="dot"></span> Open to career opportunities
+            <span class="dot"></span> <span data-i18n="status">Open to career opportunities</span>
           </p>
           <h1>Kharissa Az-Zahra</h1>
-          <p class="lead">
+          <p class="lead" data-i18n="lead">
             Telecommunication Engineering student focusing on RF, instrument
             calibration, and networking.
           </p>
@@ -64,16 +69,24 @@
               <path class="wave-bg" d="M0 14 Q 17.5 2, 35 14 T 70 14 T 105 14 T 140 14 T 175 14 T 210 14 T 245 14 T 280 14" />
               <path class="wave-fg" d="M0 14 Q 17.5 2, 35 14 T 70 14 T 105 14 T 140 14 T 175 14 T 210 14 T 245 14 T 280 14" />
             </svg>
-            <span class="rf-tag">RF • CALIBRATION • NETWORKING</span>
+            <span class="rf-tag" data-i18n="rf_tag">RF • CALIBRATION • NETWORKING</span>
           </div>
           <div class="cta">
-            <a class="btn" href="#projects">View projects</a
-            ><a class="btn ghost" href="#contact">Contact me</a>
+            <a class="btn" href="assets/cv-kharissa.pdf" download="CV-Kharissa-Az-Zahra.pdf">
+              <svg class="btn-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span data-i18n="cta_cv">Download CV</span>
+            </a>
+            <a class="btn ghost" href="#projects" data-i18n="cta_proj">View projects</a>
+            <a class="btn ghost" href="#contact" data-i18n="cta_contact">Contact me</a>
           </div>
           <div class="telemetry-strip" aria-label="Key highlights">
             <div class="t-item">
               <span class="t-val">3.62</span>
-              <span class="t-lbl">GPA / 4.00</span>
+              <span class="t-lbl" data-i18n="t_gpa">GPA / 4.00</span>
             </div>
             <div class="t-item">
               <span class="t-val">BNSP</span>
@@ -81,14 +94,14 @@
             </div>
             <div class="t-item">
               <span class="t-val">CCNA</span>
-              <span class="t-lbl">Cisco Certified</span>
+              <span class="t-lbl" data-i18n="t_ccna">Cisco Certified</span>
             </div>
             <div class="t-item">
               <span class="t-val">IDTH</span>
-              <span class="t-lbl">Calibration Intern</span>
+              <span class="t-lbl" data-i18n="t_intern">Calibration Intern</span>
             </div>
           </div>
-          <p class="hint">
+          <p class="hint" data-i18n="hint">
             Hover or click any node on the topology map to preview &amp; jump.
           </p>
         </div>
@@ -110,15 +123,15 @@
           ></svg>
           <div class="topo-readout" id="topoReadout" aria-live="polite">
             <span class="tr-dot"></span>
-            <span class="tr-text">NODE READY // SELECT DESTINATION</span>
+            <span class="tr-text" data-i18n="topo_ready">SELECT A NODE TO EXPLORE</span>
           </div>
         </div>
       </section>
 
       <section id="about">
-        <span class="sec-kicker">01 // PROFILE &amp; FOCUS</span><h2>About Me</h2>
+        <span class="sec-kicker" data-i18n="k_about">PROFILE &amp; FOCUS</span><h2 data-i18n="h_about">About Me</h2>
         <div class="cols">
-          <p>
+          <p data-i18n="about_p">
             A D4 Telecommunication Engineering student at Politeknik Negeri
             Semarang (GPA: 3.62/4.00) with a strong interest in Radio Frequency
             (RF), networking, and IoT systems. Certified in BNSP RF Engineer
@@ -126,18 +139,18 @@
             organizational leadership.
           </p>
           <dl class="facts">
-            <dt>Areas of Interest</dt>
-            <dd>
+            <dt data-i18n="dt_interest">Areas of Interest</dt>
+            <dd data-i18n="dd_interest">
               Radio Frequency (RF), cellular communication systems, test and
               calibration, fiber optic networks
             </dd>
-            <dt>Core Strengths</dt>
-            <dd>
+            <dt data-i18n="dt_strength">Core Strengths</dt>
+            <dd data-i18n="dd_strength">
               Detail-oriented, procedural compliance, continuous learner,
               collaborative team player
             </dd>
-            <dt>Career Objective</dt>
-            <dd>
+            <dt data-i18n="dt_career">Career Objective</dt>
+            <dd data-i18n="dd_career">
               RF Engineer / Test and Calibration Engineer in the
               telecommunications industry
             </dd>
@@ -146,67 +159,67 @@
       </section>
 
       <section id="education">
-        <span class="sec-kicker">02 // ACADEMIC RECORD</span><h2>Education</h2>
+        <span class="sec-kicker" data-i18n="k_edu">ACADEMIC RECORD</span><h2 data-i18n="h_edu">Education</h2>
         <ol class="timeline">
           <li>
-            <time>2023 - Present</time>
-            <h3>Applied Bachelor (D4) in Telecommunication Engineering</h3>
-            <p>Politeknik Negeri Semarang. GPA 3.62 / 4.00.</p>
+            <time data-i18n="edu1_time">2023 - Present</time>
+            <h3 data-i18n="edu1_title">Applied Bachelor (D4) in Telecommunication Engineering</h3>
+            <p data-i18n="edu1_desc">Politeknik Negeri Semarang. GPA 3.62 / 4.00.</p>
           </li>
           <li>
             <time>2020 - 2023</time>
-            <h3>SMA Muhammadiyah 01 Pekajangan</h3>
-            <p>Mathematics and Natural Sciences (MIPA) Major.</p>
+            <h3 data-i18n="edu2_title">SMA Muhammadiyah 01 Pekajangan in Pekalongan</h3>
+            <p data-i18n="edu2_desc">Mathematics and Natural Sciences (MIPA) Major.</p>
           </li>
         </ol>
       </section>
 
       <section id="skills">
-        <span class="sec-kicker">03 // CORE COMPETENCIES</span><h2>Skills</h2>
+        <span class="sec-kicker" data-i18n="k_skills">CORE COMPETENCIES</span><h2 data-i18n="h_skills">Skills</h2>
         <div class="tabs" role="tablist">
-          <button role="tab" aria-selected="true" data-tab="tech">
+          <button role="tab" aria-selected="true" data-tab="tech" data-i18n="tab_tech">
             Technical
           </button>
-          <button role="tab" aria-selected="false" data-tab="soft">
+          <button role="tab" aria-selected="false" data-tab="soft" data-i18n="tab_soft">
             Soft Skills
           </button>
         </div>
         <ul class="skills" id="tech">
-          <li><span class="sk-code">01</span>Basic Python for networking</li>
-          <li><span class="sk-code">02</span>ISO/IEC 17025:2017 and measurement uncertainty</li>
-          <li><span class="sk-code">03</span>RF measurement instrument calibration and operation</li>
-          <li><span class="sk-code">04</span>Radio Frequency (RF) and cellular communication systems</li>
+          <li><span class="sk-dot" aria-hidden="true"></span><span data-i18n="sk_t1">Basic Python for networking</span></li>
+          <li><span class="sk-dot" aria-hidden="true"></span><span data-i18n="sk_t2">ISO/IEC 17025:2017 and measurement uncertainty</span></li>
+          <li><span class="sk-dot" aria-hidden="true"></span><span data-i18n="sk_t3">RF measurement instrument calibration and operation</span></li>
+          <li><span class="sk-dot" aria-hidden="true"></span><span data-i18n="sk_t4">Radio Frequency (RF) and cellular communication systems</span></li>
         </ul>
         <ul class="skills" id="soft" hidden>
-          <li>Time management</li>
-          <li>Teamwork</li>
-          <li>Communication</li>
-          <li>Problem solving</li>
+          <li data-i18n="sk_s1">Time management</li>
+          <li data-i18n="sk_s2">Teamwork</li>
+          <li data-i18n="sk_s3">Communication</li>
+          <li data-i18n="sk_s4">Problem solving</li>
         </ul>
       </section>
 
       <section id="experience">
-        <span class="sec-kicker">04 // FIELD &amp; LAB WORK</span><h2>Experience</h2>
+        <span class="sec-kicker" data-i18n="k_exp">FIELD &amp; LAB WORK</span><h2 data-i18n="h_exp">Experience</h2>
         <ol class="timeline">
           <li>
-            <time>February - July 2026</time>
-            <h3>Calibration Technician (Intern)</h3>
+            <time data-i18n="exp1_time">February - July 2026</time>
+            <h3 data-i18n="exp1_title">Calibration Technician (Intern)</h3>
             <p class="org">Indonesia Digital Test House (IDTH) Komdigi</p>
             <ul>
-              <li>
+              <li data-i18n="exp1_li1">
                 Operated and calibrated spectrum analyzers, signal generators,
                 frequency counters, as well as RF power meters and power
                 sensors.
               </li>
-              <li>
+              <li data-i18n="exp1_li2">
                 Studied fundamentals of time and frequency calibration along
                 with measurement uncertainty evaluation.
               </li>
-              <li>
+              <li data-i18n="exp1_li3">
                 Learned laboratory governance and the ISO/IEC 17025:2017 quality
                 management system.
               </li>
-              <li>
+              <li data-i18n="exp1_li4">
                 Operated EMC testing and electrical safety testing instruments.
               </li>
             </ul>
@@ -215,21 +228,21 @@
       </section>
 
       <section id="organization">
-        <span class="sec-kicker">05 // LEADERSHIP &amp; CAMPUS</span><h2>Organization</h2>
-        <p class="sub">
+        <span class="sec-kicker" data-i18n="k_org">LEADERSHIP &amp; CAMPUS</span><h2 data-i18n="h_org">Organization</h2>
+        <p class="sub" data-i18n="org_sub">
           Extracurricular organizational experience. Swipe or click a photo to
           enlarge.
         </p>
         <article class="org-card">
           <div class="org-text">
-            <time>2025 - Present</time>
-            <h3>Human Resource Development (PSDM) Staff</h3>
-            <p class="org">PDC Central Java</p>
+            <time data-i18n="org1_time">2025 - Present</time>
+            <h3 data-i18n="org1_title">Human Resource Development (PSDM) Staff</h3>
+            <p class="org" data-i18n="org1_org">PDC Central Java</p>
             <ul>
-              <li>
+              <li data-i18n="org1_li1">
                 Involved in planning, selection, and recruitment of new members.
               </li>
-              <li>
+              <li data-i18n="org1_li2">
                 Represented PDC as a delegate at the SAMBA KIP-K 2025
                 Motivational Seminar at Politeknik Negeri Semarang.
               </li>
@@ -245,7 +258,7 @@
                     loading="lazy"
                   />
                 </button>
-                <figcaption>
+                <figcaption data-i18n="org1_cap1">
                   PDC Central Java delegates at the SAMBA KIP-K 2025
                   Motivational Seminar, December 20, 2025, Politeknik Negeri
                   Semarang.
@@ -274,18 +287,18 @@
         <article class="org-card">
           <div class="org-text">
             <time>2024 - 2025</time>
-            <h3>Logistics &amp; Household Affairs Staff</h3>
+            <h3 data-i18n="org2_title">Logistics &amp; Household Affairs Staff</h3>
             <p class="org">Kamadiksi Polines</p>
             <ul>
-              <li>
+              <li data-i18n="org2_li1">
                 Managed and supplied logistical needs to ensure smooth execution
                 of organizational events.
               </li>
-              <li>
+              <li data-i18n="org2_li2">
                 Served as Chief Organizer for the Kamadiksi Polines Islamic
                 Study &amp; Iftar Gathering.
               </li>
-              <li>
+              <li data-i18n="org2_li3">
                 Participated in Gelora Mahasiswa Bidikmisi and a comparative
                 study visit to Universitas Islam Sultan Agung.
               </li>
@@ -301,7 +314,7 @@
                     loading="lazy"
                   />
                 </button>
-                <figcaption>
+                <figcaption data-i18n="org2_cap1">
                   Gelora Mahasiswa Bidikmisi KAMADIKSI, May 31, 2025, Integrated
                   Lecture Building, Politeknik Negeri Semarang.
                 </figcaption>
@@ -314,7 +327,7 @@
                     loading="lazy"
                   />
                 </button>
-                <figcaption>
+                <figcaption data-i18n="org2_cap2">
                   Served as Chief Organizer for the KAMADIKSI Polines Islamic
                   Study &amp; Iftar Gathering.
                 </figcaption>
@@ -327,7 +340,7 @@
                     loading="lazy"
                   />
                 </button>
-                <figcaption>
+                <figcaption data-i18n="org2_cap3">
                   Comparative study visit to Universitas Islam Sultan Agung
                   (FORBISA x KAMADIKSI) to exchange organizational development
                   insights.
@@ -356,8 +369,8 @@
       </section>
 
       <section id="gallery">
-        <span class="sec-kicker">06 // IDTH DOCUMENTATION</span><h2>Internship Gallery</h2>
-        <p class="sub">
+        <span class="sec-kicker" data-i18n="k_gal">IDTH DOCUMENTATION</span><h2 data-i18n="h_gal">Internship Gallery</h2>
+        <p class="sub" data-i18n="gal_sub">
           Highlights from six months at IDTH Komdigi. Swipe or click a photo to
           enlarge.
         </p>
@@ -366,6 +379,7 @@
             <figure class="slide">
               <button
                 type="button"
+                data-cap-key="gal_cap1"
                 data-cap="Internship Certificate: LISN Rohde &amp; Schwarz ENV432 Calibration (Feb 9 - Jul 31, 2026)"
               >
                 <img
@@ -374,7 +388,7 @@
                   loading="lazy"
                 />
               </button>
-              <figcaption>
+              <figcaption data-i18n="gal_cap1">
                 Internship Certificate: LISN Rohde &amp; Schwarz ENV432
                 Calibration (Feb 9 – Jul 31, 2026)
               </figcaption>
@@ -382,6 +396,7 @@
             <figure class="slide">
               <button
                 type="button"
+                data-cap-key="gal_cap2"
                 data-cap="Internship Certificate: Laboratory Management, QMS, and EMC &amp; Electrical Testing (Feb 2 - Apr 20, 2026)"
               >
                 <img
@@ -390,7 +405,7 @@
                   loading="lazy"
                 />
               </button>
-              <figcaption>
+              <figcaption data-i18n="gal_cap2">
                 Internship Certificate: Laboratory Management, QMS, and EMC
                 &amp; Electrical Testing (Feb 2 – Apr 20, 2026)
               </figcaption>
@@ -398,6 +413,7 @@
             <figure class="slide">
               <button
                 type="button"
+                data-cap-key="gal_cap3"
                 data-cap="Internship Certificate: Radio Frequency (RF) Measurement Instrument Operation &amp; Calibration (May 4 - Jul 31, 2026)"
               >
                 <img
@@ -406,7 +422,7 @@
                   loading="lazy"
                 />
               </button>
-              <figcaption>
+              <figcaption data-i18n="gal_cap3">
                 Internship Certificate: RF Measurement Instrument Operation
                 &amp; Calibration (May 4 – Jul 31, 2026)
               </figcaption>
@@ -414,6 +430,7 @@
             <figure class="slide">
               <button
                 type="button"
+                data-cap-key="gal_cap4"
                 data-cap="Calibrating a Spectrum Analyzer at the IDTH Calibration Laboratory"
               >
                 <img
@@ -422,7 +439,7 @@
                   loading="lazy"
                 />
               </button>
-              <figcaption>
+              <figcaption data-i18n="gal_cap4">
                 Calibrating a Spectrum Analyzer at the IDTH Calibration
                 Laboratory
               </figcaption>
@@ -430,6 +447,7 @@
             <figure class="slide">
               <button
                 type="button"
+                data-cap-key="gal_cap5"
                 data-cap="Master of Ceremonies at IDTH Connect Class"
               >
                 <img
@@ -438,11 +456,12 @@
                   loading="lazy"
                 />
               </button>
-              <figcaption>Master of Ceremonies at IDTH Connect Class</figcaption>
+              <figcaption data-i18n="gal_cap5">Master of Ceremonies at IDTH Connect Class</figcaption>
             </figure>
             <figure class="slide">
               <button
                 type="button"
+                data-cap-key="gal_cap6"
                 data-cap="Group documentation with fellow interns and mentor at IDTH Komdigi"
               >
                 <img
@@ -451,7 +470,7 @@
                   loading="lazy"
                 />
               </button>
-              <figcaption>
+              <figcaption data-i18n="gal_cap6">
                 Group documentation with fellow interns and mentor at IDTH
                 Komdigi
               </figcaption>
@@ -459,6 +478,7 @@
             <figure class="slide">
               <button
                 type="button"
+                data-cap-key="gal_cap7"
                 data-cap="Documentation after testing inside the Antenna Calibration Chamber"
               >
                 <img
@@ -467,7 +487,7 @@
                   loading="lazy"
                 />
               </button>
-              <figcaption>
+              <figcaption data-i18n="gal_cap7">
                 Documentation after testing inside the Antenna Calibration
                 Chamber
               </figcaption>
@@ -475,6 +495,7 @@
             <figure class="slide">
               <button
                 type="button"
+                data-cap-key="gal_cap8"
                 data-cap="Documentation inside the EMC Chamber"
               >
                 <img
@@ -483,7 +504,7 @@
                   loading="lazy"
                 />
               </button>
-              <figcaption>Documentation inside the EMC Chamber</figcaption>
+              <figcaption data-i18n="gal_cap8">Documentation inside the EMC Chamber</figcaption>
             </figure>
           </div>
           <div class="sl-nav">
@@ -520,8 +541,8 @@
       </section>
 
       <section id="projects">
-        <span class="sec-kicker">07 // ENGINEERING BUILDS</span><h2>Projects</h2>
-        <p class="sub">
+        <span class="sec-kicker" data-i18n="k_proj">ENGINEERING PROJECTS</span><h2 data-i18n="h_proj">Projects</h2>
+        <p class="sub" data-i18n="proj_sub">
           Engineering prototypes and research projects I have built. Click a
           photo to enlarge.
         </p>
@@ -530,6 +551,7 @@
             <figure class="pfig">
               <button
                 type="button"
+                data-cap-key="proj1_cap"
                 data-cap="Sensor and control modules (Thermavisiona Sensor, Socket, Sense, Supervise) used in the research."
               >
                 <img
@@ -539,19 +561,19 @@
                   loading="lazy"
                 />
               </button>
-              <figcaption>
+              <figcaption data-i18n="proj1_cap">
                 Sensor and control modules (Thermavisiona Sensor, Socket, Sense,
                 Supervise) used in the research.
               </figcaption>
             </figure>
             <div class="pbody">
-              <h3>Occupancy Detection-Based AC Control System</h3>
-              <p>
+              <h3 data-i18n="proj1_title">Occupancy Detection-Based AC Control System</h3>
+              <p data-i18n="proj1_desc">
                 An automated air conditioner control system that detects human
                 occupancy inside a room so the AC operates only when needed to
                 optimize energy efficiency.
               </p>
-              <p class="tags">
+              <p class="tags" data-i18n="proj1_tags">
                 IoT, Occupancy detection, Energy efficiency, Sensors
               </p>
             </div>
@@ -560,6 +582,7 @@
             <figure class="pfig">
               <button
                 type="button"
+                data-cap-key="proj2_cap"
                 data-cap="Presenting the smart donation box prototype and live dashboard with the team."
               >
                 <img
@@ -569,20 +592,20 @@
                   loading="lazy"
                 />
               </button>
-              <figcaption>
+              <figcaption data-i18n="proj2_cap">
                 Presenting the smart donation box prototype and live dashboard
                 with the team.
               </figcaption>
             </figure>
             <div class="pbody">
-              <h3>IoT-Based Smart Donation Box</h3>
-              <p>
+              <h3 data-i18n="proj2_title">IoT-Based Smart Donation Box</h3>
+              <p data-i18n="proj2_desc">
                 A smart donation box prototype that digitally records incoming
                 contributions. Data is transmitted to a realtime database and
                 displayed on a web dashboard and mobile app for live fund
                 monitoring.
               </p>
-              <p class="tags">
+              <p class="tags" data-i18n="proj2_tags">
                 IoT, Realtime database, Web dashboard, Mobile application
               </p>
             </div>
@@ -591,8 +614,8 @@
       </section>
 
       <section id="certificates">
-        <span class="sec-kicker">08 // VERIFIED CREDENTIALS</span><h2>Certificates</h2>
-        <p class="sub">
+        <span class="sec-kicker" data-i18n="k_cert">VERIFIED CREDENTIALS</span><h2 data-i18n="h_cert">Certificates</h2>
+        <p class="sub" data-i18n="cert_sub">
           Swipe or click a certificate to enlarge.
         </p>
         <div class="slider cert-slider" data-slider>
@@ -601,6 +624,7 @@
               <button
                 type="button"
                 data-shape="portrait"
+                data-cap-key="cert1_cap"
                 data-cap="RF Engineer, Certificate of Competence - BNSP, valid 2025 - 2028"
               >
                 <img
@@ -610,8 +634,8 @@
                 />
               </button>
               <figcaption>
-                <b>RF Engineer, Certificate of Competence</b>
-                <span>BNSP, valid 2025 - 2028</span>
+                <b data-i18n="cert1_b">RF Engineer, Certificate of Competence</b>
+                <span data-i18n="cert1_s">BNSP, valid 2025 - 2028</span>
               </figcaption>
             </figure>
             <figure class="slide">
@@ -703,46 +727,74 @@
       </section>
 
       <section id="contact">
-        <span class="sec-kicker">09 // ESTABLISH LINK</span><h2>Contact</h2>
-        <p>
-          Feel free to reach out via email for internship, full-time job, or
-          collaboration opportunities.
+        <span class="sec-kicker" data-i18n="k_contact">GET IN TOUCH</span><h2 data-i18n="h_contact">Contact</h2>
+        <p data-i18n="contact_p">
+          Feel free to reach out via email for full-time roles, career
+          opportunities, or collaboration.
         </p>
         <div class="rf-wave" aria-hidden="true">
           <svg viewBox="0 0 280 28" preserveAspectRatio="none">
             <path class="wave-bg" d="M0 14 Q 17.5 2, 35 14 T 70 14 T 105 14 T 140 14 T 175 14 T 210 14 T 245 14 T 280 14" />
             <path class="wave-fg" d="M0 14 Q 17.5 2, 35 14 T 70 14 T 105 14 T 140 14 T 175 14 T 210 14 T 245 14 T 280 14" />
           </svg>
-          <span class="rf-tag">RF • CALIBRATION • NETWORKING</span>
+          <span class="rf-tag" data-i18n="rf_tag_2">RF • CALIBRATION • NETWORKING</span>
         </div>
-        <div class="cta">
-          <button class="btn" id="copy" data-email="kharissazahraaa@gmail.com">
-            Copy email
+        <div class="cta social-cta">
+          <a class="btn" href="assets/cv-kharissa.pdf" download="CV-Kharissa-Az-Zahra.pdf">
+            <svg class="btn-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="7 10 12 15 17 10"></polyline>
+              <line x1="12" y1="15" x2="12" y2="3"></line>
+            </svg>
+            <span class="btn-txt" data-i18n="cta_cv">Download CV</span>
+          </a>
+          <button class="btn ghost" id="copy" data-email="kharissazahraaa@gmail.com">
+            <svg class="btn-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+            </svg>
+            <span class="btn-txt" data-i18n="btn_copy">Copy email</span>
           </button>
-          <a class="btn ghost" href="mailto:kharissazahraaa@gmail.com"
-            >Send email</a
-          >
+          <a class="btn ghost" href="mailto:kharissazahraaa@gmail.com">
+            <svg class="btn-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+            </svg>
+            <span class="btn-txt" data-i18n="btn_send">Send email</span>
+          </a>
           <a
             class="btn ghost"
             href="https://www.linkedin.com/in/kharissa-az-zahra-4666bb395?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_android"
             target="_blank"
             rel="noopener noreferrer"
-            >LinkedIn</a
           >
+            <svg class="btn-ico" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor">
+              <path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0 1 15.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z"/>
+            </svg>
+            <span class="btn-txt">LinkedIn</span>
+          </a>
           <a
             class="btn ghost"
             href="https://github.com/KharissaAzZahra"
             target="_blank"
             rel="noopener noreferrer"
-            >GitHub</a
           >
+            <svg class="btn-ico" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor">
+              <path d="M12 2A10 10 0 0 0 2 12C2 16.42 4.87 20.17 8.84 21.5C9.34 21.58 9.5 21.27 9.5 21C9.5 20.77 9.5 20.14 9.5 19.31C6.73 19.91 6.14 17.97 6.14 17.97C5.68 16.81 5.03 16.5 5.03 16.5C4.12 15.88 5.1 15.9 5.1 15.9C6.1 15.97 6.63 16.93 6.63 16.93C7.5 18.45 8.97 18 9.54 17.76C9.63 17.11 9.89 16.67 10.17 16.42C7.95 16.17 5.62 15.31 5.62 11.5C5.62 10.39 6 9.5 6.65 8.79C6.55 8.54 6.2 7.5 6.75 6.15C6.75 6.15 7.59 5.88 9.5 7.17C10.29 6.95 11.15 6.84 12 6.84C12.85 6.84 13.71 6.95 14.5 7.17C16.41 5.88 17.25 6.15 17.25 6.15C17.8 7.5 17.45 8.54 17.35 8.79C18 9.5 18.38 10.39 18.38 11.5C18.38 15.32 16.04 16.16 13.81 16.41C14.17 16.72 14.5 17.33 14.5 18.26C14.5 19.6 14.5 20.68 14.5 21C14.5 21.27 14.66 21.59 15.17 21.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2Z"/>
+            </svg>
+            <span class="btn-txt">GitHub</span>
+          </a>
           <a
             class="btn ghost"
             href="https://www.instagram.com/kharissaaz"
             target="_blank"
             rel="noopener noreferrer"
-            >Instagram</a
           >
+            <svg class="btn-ico" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor">
+              <path d="M7.8 2H16.2C19.4 2 22 4.6 22 7.8V16.2A5.8 5.8 0 0 1 16.2 22H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2M7.6 4A3.6 3.6 0 0 0 4 7.6V16.4C4 18.39 5.61 20 7.6 20H16.4A3.6 3.6 0 0 0 20 16.4V7.6C20 5.61 18.39 4 16.4 4H7.6M17.25 5.5A1.25 1.25 0 0 1 18.5 6.75A1.25 1.25 0 0 1 17.25 8A1.25 1.25 0 0 1 16 6.75A1.25 1.25 0 0 1 17.25 5.5M12 7A5 5 0 0 1 17 12A5 5 0 0 1 12 17A5 5 0 0 1 7 12A5 5 0 0 1 12 7M12 9A3 3 0 0 0 9 12A3 3 0 0 0 12 15A3 3 0 0 0 15 12A3 3 0 0 0 12 9Z"/>
+            </svg>
+            <span class="btn-txt">Instagram</span>
+          </a>
         </div>
         <p id="toast" role="status" aria-live="polite"></p>
       </section>
